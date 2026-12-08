@@ -1,6 +1,6 @@
 ## Hey 👋
 Computer Science student based in Colorado.
-
+I’m currently working on a trial-history model with separate stimulus and choice parameters
 <!--
 **APalmer23/APalmer23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
